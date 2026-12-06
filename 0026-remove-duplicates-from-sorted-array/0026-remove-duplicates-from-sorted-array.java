@@ -1,16 +1,15 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-      TreeSet<Integer> tset = new TreeSet<>();
-
-       for(int i : nums){
-        tset.add(i);
-       }
 
        int i = 0;
-       for(int j: tset){
-        nums[i++] = j;
+       for(int j = 1; j < nums.length; j++){
+        if(nums[i] != nums[j]){
+            nums[++i] = nums[j];
+        }
+        
        }
 
-       return i;
+       return i + 1;
+        
     }
 }
