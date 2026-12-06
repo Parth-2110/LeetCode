@@ -1,32 +1,23 @@
 class Solution {
     public int[] rearrangeArray(int[] nums) {
 
-        List<Integer> list1 = new ArrayList<>();
-        List<Integer> list2 = new ArrayList<>();
+            int[] ans = new int[nums.length];
+            int pos = 0;
+            int neg = 1;
 
-        for(int i = 0; i < nums.length; i++){
-            if(nums[i] > 0){
-                list1.add(nums[i]);
+            for(int i = 0; i < nums.length; i++){
+
+                if(nums[i] > 0){
+                    ans[pos] = nums[i];
+                    pos += 2;
+                }
+
+                else{
+                    ans[neg] = nums[i];
+                    neg += 2;
+                }
             }
 
-            else{
-                list2.add(nums[i]);
-            }
-        }
-
-        int k = 0;
-        int m = 0;
-        for(int i = 0; i < nums.length; i++){
-
-            if(i % 2 == 0){
-                nums[i] = list1.get(k++);
-            }
-
-            else{
-                nums[i] = list2.get(m++);
-            }
-        }
-        
-        return nums;
+            return ans;
     }
 }
