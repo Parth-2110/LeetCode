@@ -1,17 +1,16 @@
 class Solution {
     public int missingNumber(int[] nums) {
 
-        Arrays.sort(nums);
-        int n = nums.length;
+     int n = nums.length;   
+     int ans = 0;
+     for(int i = 0; i <= n; i++){
+        ans = ans ^ i;
+     }
 
-        int m = 0;
-        for(int i = 0; i < n; i++){
-            if(nums[i] != m){
-                return m;
-            }
-            m++;
+     for(int i = 0; i < n; i++){
+        ans = ans ^ nums[i];
+     }
 
-        }
-        return m;
+     return ans;
     }
 }
