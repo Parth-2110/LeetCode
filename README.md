@@ -88,6 +88,7 @@ This repository serves as:
 | [0152-maximum-product-subarray](https://github.com/Parth-2110/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Parth-2110/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Parth-2110/LeetCode/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/Parth-2110/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Parth-2110/LeetCode/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Parth-2110/LeetCode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Parth-2110/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -137,6 +138,7 @@ This repository serves as:
 | [0075-sort-colors](https://github.com/Parth-2110/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Parth-2110/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Parth-2110/LeetCode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Parth-2110/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Parth-2110/LeetCode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Parth-2110/LeetCode/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Parth-2110/LeetCode/tree/master/0451-sort-characters-by-frequency) |
@@ -146,6 +148,7 @@ This repository serves as:
 | [0004-median-of-two-sorted-arrays](https://github.com/Parth-2110/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Parth-2110/LeetCode/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/Parth-2110/LeetCode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Parth-2110/LeetCode/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Parth-2110/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 ## Dynamic Programming
 |  |
@@ -164,6 +167,7 @@ This repository serves as:
 | [0141-linked-list-cycle](https://github.com/Parth-2110/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Parth-2110/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Parth-2110/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Parth-2110/LeetCode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Parth-2110/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Parth-2110/LeetCode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Parth-2110/LeetCode/tree/master/0268-missing-number) |
@@ -200,6 +204,7 @@ This repository serves as:
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Parth-2110/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Parth-2110/LeetCode/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Parth-2110/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Binary Search
@@ -276,6 +281,7 @@ This repository serves as:
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Parth-2110/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Parth-2110/LeetCode/tree/master/0229-majority-element-ii) |
 ## Quicksort
 |  |
