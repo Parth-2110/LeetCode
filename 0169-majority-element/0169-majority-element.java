@@ -1,7 +1,22 @@
 class Solution {
     public int majorityElement(int[] nums) {
 
-        Arrays.sort(nums);
-        return nums[nums.length/2];
+     int count = 0;
+     int candi = 0;
+
+     for(int n : nums){
+        if(count == 0){
+            candi = n;
+        }
+
+        if(n == candi){
+            count++;
+        }
+        else{
+            count--;
+        }
+     }
+
+     return candi;
     }
 }
