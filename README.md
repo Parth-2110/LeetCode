@@ -287,6 +287,7 @@ This repository serves as:
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Parth-2110/LeetCode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Parth-2110/LeetCode/tree/master/0075-sort-colors) |
 ## Linked List
 |  |
 | ------- |
@@ -322,4 +323,8 @@ This repository serves as:
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Parth-2110/LeetCode/tree/master/0268-missing-number) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Parth-2110/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
