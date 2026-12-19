@@ -1,6 +1,6 @@
 class Solution {
     public boolean search(int[] nums, int target) {
-        
+
         int left = 0;
         int right = nums.length - 1;
 
@@ -12,23 +12,21 @@ class Solution {
                 return true;
             }
 
-            if(nums[left] == nums[mid]){
+             if(nums[left] == nums[mid]){
                left++;
                 continue;
             }
 
-            else if(nums[mid] >= nums[left]){
-
-                if(nums[left] <= target && target <= nums[mid]){
+            else if(nums[left] <= nums[mid]){
+                if(target >= nums[left] && target < nums[mid]){
                     right = mid - 1;
                 }
                 else{
                     left = mid + 1;
                 }
             }
-
             else{
-                if(target <= nums[right] && target >= nums[mid]){
+                if(target > nums[mid] && target <= nums[right]){
                     left = mid + 1;
                 }
                 else{
@@ -36,7 +34,6 @@ class Solution {
                 }
             }
         }
-
         return false;
     }
 }
